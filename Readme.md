@@ -114,4 +114,4 @@ For each endpoint the framework covers:
 
 ## Author
 
-https://github.com/alekseyfagimovv/ — [TODO: LinkedIn / Telegram]
+https://github.com/alekseyfagimovv/ 
