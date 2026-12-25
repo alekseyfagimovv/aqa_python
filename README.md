@@ -1,4 +1,6 @@
-# FastAPI Test Framework
+# FastAPI Test Framework Active MVP — core API & UI test suites implemented
+
+> **Status:** Active MVP — core API & UI test suites implemented
 
 API test framework for the [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template).
 Built with Python, pytest and requests. Designed as a portfolio project to demonstrate
@@ -35,9 +37,9 @@ a structured, maintainable approach to API testing.
 ## Project Structure
 
     aqa_python/
-    ├── clients/        # Environment settings (base URL, credentials)
+    ├── clients/         # HTTP clients (AuthClient, UsersClient, ItemsClient)
     ├── models/          # Pydantic schemas for requests and responses
-    ├── config/         # HTTP clients (AuthClient, UsersClient, ItemsClient)
+    ├── config/          # Environment settings (base URL, credentials)
     ├── pages/           # Page Objects (for Playwright UI tests) 
     ├── fixtures/        # pytest fixtures: sessions, tokens, data factories
     ├── tests/           # Test modules grouped by feature
@@ -83,7 +85,7 @@ Python QA Automation Framework (API + UI)
 1. **Clone and install dependencies**
 
 ```bash
-git clone https://github.com
+git clone https://github.com/alekseyfagimovv/aqa_python/
 cd aqa_python
 uv sync
 playwright install chromium
