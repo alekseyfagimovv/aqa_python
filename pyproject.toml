@@ -7,11 +7,12 @@ authors = [
     { name = "alekseyfagimovv", email = "alekseyfagimovv@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi>=0.168.4",
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "uvicorn>=0.58.0",
+]
 
 [project.scripts]
 aqa-python = "aqa_python:main"
-
-[build-system]
-requires = ["uv_build>=0.13.6,<0.14.0"]
-build-backend = "uv_build"
