@@ -78,28 +78,6 @@ For each endpoint the framework covers:
 ---
 
 ## Getting Started
-Python QA Automation Framework (API + UI)
-
-End-to-end test automation framework built with Python, Pytest, Playwright, and Requests. Designed with a layered architecture to validate REST API endpoints, role-based access control, security checks, and critical UI user flows.
-
-Tech Stack
-
-• Language: Python 3.11+
-• Test Runner & Reporting: Pytest, Allure Report
-• API Automation: Requests, Pydantic (schema validation), Faker
-• UI Automation: Playwright (Page Object Model)
-• DevOps & CI/CD: Docker, GitHub Actions
-
-Key Features
-
-• Layered Architecture: Clean separation between configuration, HTTP clients, page objects, fixtures, and test suites.
-• API & Contract Testing: Positive/negative scenarios, status code verification, and strict JSON validation via Pydantic.
-• Security & RBAC Checks: Coverage for authentication (JWT), role permissions (401/403), IDOR, and input validation (422).
-• UI E2E Testing: Maintainable browser tests built on Playwright with the Page Object pattern.
-• Isolated Execution: Session/function-scoped fixtures with automatic test data generation and cleanup.
-
-Getting Started
-
 
 1. Clone and install dependencies
 
