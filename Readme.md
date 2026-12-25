@@ -77,41 +77,54 @@ For each endpoint the framework covers:
 
 ---
 
-## Test Design Approach
-
-- in development
-
----
-
 ## Getting Started
+Python QA Automation Framework (API + UI)
 
-- in development
+End-to-end test automation framework built with Python, Pytest, Playwright, and Requests. Designed with a layered architecture to validate REST API endpoints, role-based access control, security checks, and critical UI user flows.
 
-### Prerequisites
+Tech Stack
 
-- in development
+• Language: Python 3.11+
+• Test Runner & Reporting: Pytest, Allure Report
+• API Automation: Requests, Pydantic (schema validation), Faker
+• UI Automation: Playwright (Page Object Model)
+• DevOps & CI/CD: Docker, GitHub Actions
 
-### Installation
+Key Features
 
-- in development
+• Layered Architecture: Clean separation between configuration, HTTP clients, page objects, fixtures, and test suites.
+• API & Contract Testing: Positive/negative scenarios, status code verification, and strict JSON validation via Pydantic.
+• Security & RBAC Checks: Coverage for authentication (JWT), role permissions (401/403), IDOR, and input validation (422).
+• UI E2E Testing: Maintainable browser tests built on Playwright with the Page Object pattern.
+• Isolated Execution: Session/function-scoped fixtures with automatic test data generation and cleanup.
 
-### Configuration
+Getting Started
 
-- in development
 
-## Running Tests
+1. Clone and install dependencies
 
-- in development
+bash
+git clone https://github.com/alekseyfagimovv/aqa_python
+cd aqa_python
+uv add pyproject.toml
+playwright install chromium
 
----
+2. Run tests locally
 
-## Test Markers
+bash
+# Run all tests with Allure results
+pytest --alluredir=allure-results
 
-- in development
+# Run specific suites
+pytest -m api
+pytest -m ui
 
----
+3. Run in Docker
+
+bash
+docker build -t aqa-framework .
+docker run --rm aqa-framework
  
-
 ## Author
 
 https://github.com/alekseyfagimovv/ 
