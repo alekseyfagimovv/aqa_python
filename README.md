@@ -78,6 +78,7 @@ For each endpoint the framework covers:
 ---
 
 ## Getting Started
+Python QA Automation Framework (API + UI)
 
 1. **Clone and install dependencies**
 
