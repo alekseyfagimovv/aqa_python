@@ -34,11 +34,11 @@ a structured, maintainable approach to API testing.
 
 ## Project Structure
 
-    my_test_framework/
-    ├── config/          # Environment settings (base URL, credentials)
+    aqa_python/
+    ├── clients/        # Environment settings (base URL, credentials)
     ├── models/          # Pydantic schemas for requests and responses
-    ├── clients/         # HTTP clients (AuthClient, UsersClient, ItemsClient)
-    ├── pages/           # Page Objects (for Playwright UI tests) [TODO]
+    ├── config/         # HTTP clients (AuthClient, UsersClient, ItemsClient)
+    ├── pages/           # Page Objects (for Playwright UI tests) 
     ├── fixtures/        # pytest fixtures: sessions, tokens, data factories
     ├── tests/           # Test modules grouped by feature
     │   ├── test_auth.py
