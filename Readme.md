@@ -82,26 +82,26 @@ For each endpoint the framework covers:
 1. Clone and install dependencies
 
 bash
-git clone https://github.com/alekseyfagimovv/aqa_python
-cd aqa_python
-uv add pyproject.toml
-playwright install chromium
+- git clone https://github.com/alekseyfagimovv/aqa_python
+- cd aqa_python
+- uv add pyproject.toml
+- playwright install chromium
 
 2. Run tests locally
 
 bash
 # Run all tests with Allure results
-pytest --alluredir=allure-results
+- pytest --alluredir=allure-results
 
 # Run specific suites
-pytest -m api
-pytest -m ui
+- pytest -m api
+- pytest -m ui
 
 3. Run in Docker
 
 bash
-docker build -t aqa-framework .
-docker run --rm aqa-framework
+- docker build -t aqa-framework 
+- docker run --rm aqa-framework
  
 ## Author
 
